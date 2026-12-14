@@ -1,0 +1,5 @@
+# Keep private owner password hash, session secret, and visitor messages out of Git
+server/data/owner-config.json
+server/data/messages.json
+.DS_Store
+Thumbs.db
