@@ -57,120 +57,41 @@
 
         <!-- Outer segmented AI telemetry circle -->
         <g class="ai-spin-cw">
-          <circle cx="400" cy="400" r="356" stroke="url(#aiRingGradA)" stroke-width="1.2" stroke-dasharray="18 14 6 14" />
-          <circle cx="400" cy="400" r="334" stroke="url(#aiRingGradB)" stroke-width="1" stroke-dasharray="90 36 24 36" opacity="0.55" />
+          <circle cx="400" cy="400" r="356" stroke="url(#aiRingGradA)" stroke-width="1.5" stroke-dasharray="18 14 6 14" />
+          <circle cx="400" cy="400" r="334" stroke="url(#aiRingGradB)" stroke-width="1" stroke-dasharray="90 36 24 36" opacity="0.7" />
+          <circle cx="400" cy="44" r="5" fill="var(--accent-blue)" opacity="0.8" />
+          <circle cx="756" cy="400" r="4.5" fill="var(--accent-violet)" opacity="0.8" />
+          <circle cx="400" cy="756" r="5" fill="var(--accent-indigo)" opacity="0.8" />
+          <circle cx="44" cy="400" r="4.5" fill="var(--accent-blue)" opacity="0.75" />
         </g>
 
-        <!-- Middle neural orbit circle -->
+        <!-- Middle neural orbit circle with connected nodes -->
         <g class="ai-spin-ccw">
-          <circle cx="400" cy="400" r="258" stroke="url(#aiRingGradB)" stroke-width="1.2" stroke-dasharray="6 10" />
-          <circle cx="400" cy="400" r="226" stroke="var(--accent-indigo)" stroke-width="1" stroke-dasharray="140 50" opacity="0.38" />
+          <circle cx="400" cy="400" r="258" stroke="url(#aiRingGradB)" stroke-width="1.4" stroke-dasharray="6 10" />
+          <circle cx="400" cy="400" r="226" stroke="var(--accent-indigo)" stroke-width="1" stroke-dasharray="140 50" opacity="0.45" />
+          <line x1="400" y1="142" x2="623" y2="529" stroke="var(--accent-blue)" stroke-width="0.9" opacity="0.22" />
+          <line x1="623" y1="529" x2="177" y2="529" stroke="var(--accent-violet)" stroke-width="0.9" opacity="0.22" />
+          <line x1="177" y1="529" x2="400" y2="142" stroke="var(--accent-indigo)" stroke-width="0.9" opacity="0.22" />
+          <circle cx="400" cy="142" r="6" fill="var(--accent-blue)" opacity="0.85" />
+          <circle cx="623" cy="529" r="6" fill="var(--accent-violet)" opacity="0.85" />
+          <circle cx="177" cy="529" r="6" fill="var(--accent-indigo)" opacity="0.85" />
         </g>
 
         <!-- Inner AI core orbit & neural core halo -->
         <g class="ai-spin-fast">
-          <circle cx="400" cy="400" r="144" stroke="url(#aiRingGradA)" stroke-width="1.3" stroke-dasharray="42 18 12 18" />
+          <circle cx="400" cy="400" r="144" stroke="url(#aiRingGradA)" stroke-width="1.6" stroke-dasharray="42 18 12 18" />
+          <circle cx="400" cy="256" r="4" fill="var(--accent-blue)" opacity="0.9" />
+          <circle cx="544" cy="400" r="4" fill="var(--accent-violet)" opacity="0.9" />
         </g>
 
-        <circle class="ai-core-halo" cx="400" cy="400" r="82" stroke="url(#aiRingGradA)" stroke-width="1" opacity="0.45" />
-        <circle class="ai-core-halo" cx="400" cy="400" r="34" fill="url(#aiRingGradA)" opacity="0.14" />
+        <circle class="ai-core-halo" cx="400" cy="400" r="82" stroke="url(#aiRingGradA)" stroke-width="1.2" opacity="0.55" />
+        <circle class="ai-core-halo" cx="400" cy="400" r="34" fill="url(#aiRingGradA)" opacity="0.18" />
       </svg>
     </div>
     <div class="bg-cursor-glow" id="bgCursorGlow"></div>
   </div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
-
-  <!-- ====================================================================
-       NAME-ENTRY WELCOME GATE (Computer + AI/ML Chart + Name Verification)
-       ==================================================================== -->
-  <section id="welcomeGate" class="welcome-gate" aria-label="Enter Name to Launch Portfolio">
-    <div class="container gate-grid">
-      <div class="gate-visual-col">
-        <!-- Developer Computer Workstation -->
-        <div class="computer-mockup" aria-hidden="true">
-          <div class="computer-bezel">
-            <div class="computer-screen">
-              <div class="screen-bar">
-                <span class="screen-title">kajal_csaiml_studio.py</span>
-              </div>
-              <pre class="screen-code"><code><span class="tok-kw">class</span> <span class="tok-fn">KajalPortfolio</span>:
-  track = <span class="tok-str">"B.Tech CSAIML · JUET Guna"</span>
-  focus = [<span class="tok-str">"Software Dev"</span>, <span class="tok-str">"AI &amp; ML"</span>, <span class="tok-str">"Web"</span>]
-  status = <span class="tok-str">"Open to Internships"</span></code></pre>
-
-              <!-- Embedded AI/ML Live Chart on Computer Screen -->
-              <div class="gate-chart-box">
-                <div class="chart-box-head">
-                  <span>AI &amp; ML Neural Growth Curve</span>
-                </div>
-                <svg class="aiml-chart-svg" viewBox="0 0 360 110" fill="none">
-                  <defs>
-                    <linearGradient id="gateChartFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stop-color="var(--accent-blue)" stop-opacity="0.28" />
-                      <stop offset="100%" stop-color="var(--accent-blue)" stop-opacity="0" />
-                    </linearGradient>
-                  </defs>
-                  <line x1="16" y1="88" x2="344" y2="88" stroke="rgba(148,163,184,0.28)" stroke-width="1" />
-                  <line x1="16" y1="54" x2="344" y2="54" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4" />
-                  <line x1="16" y1="20" x2="344" y2="20" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4" />
-                  <path
-                    d="M16 84 C64 78, 86 60, 128 56 C170 52, 196 34, 244 28 C286 22, 314 14, 344 12 L344 88 L16 88 Z"
-                    fill="url(#gateChartFill)"
-                  />
-                  <path
-                    class="chart-curve-path"
-                    d="M16 84 C64 78, 86 60, 128 56 C170 52, 196 34, 244 28 C286 22, 314 14, 344 12"
-                    stroke="var(--accent-blue)"
-                    stroke-width="2.6"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <div class="chart-axis-labels">
-                  <span>C++ / DSA</span>
-                  <span>Web &amp; React</span>
-                  <span>Python</span>
-                  <span>AI &amp; ML</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="computer-neck"></div>
-          <div class="computer-base"></div>
-        </div>
-      </div>
-
-      <div class="page-block gate-entry-card">
-        <h1 class="gate-title">Enter Name to Open Portfolio</h1>
-        <p class="project-description">
-          Type <strong>Kajal Gupta</strong> (or <strong>Kajal</strong>) below to unlock the workstation,
-          AI Robot guide, projects, and credentials.
-        </p>
-
-        <form id="welcomeGateForm" class="contact-form" novalidate>
-          <div class="form-field">
-            <label for="gateNameInput">Portfolio Name</label>
-            <span id="gateNameHint" class="field-hint">Enter: Kajal Gupta</span>
-            <input
-              type="text"
-              id="gateNameInput"
-              required
-              autocomplete="off"
-              placeholder="Type Kajal Gupta..."
-              aria-describedby="gateNameHint"
-            >
-          </div>
-          <button type="submit" class="btn btn-primary">
-            <span>Enter Portfolio</span>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M5 12h14M13 5l7 7-7 7"></path>
-            </svg>
-          </button>
-          <div id="gateStatus" class="form-status is-error" hidden role="status" aria-live="polite"></div>
-        </form>
-      </div>
-    </div>
-  </section>
 
   <!-- ====================================================================
        SITE HEADER & NAVIGATION
@@ -245,6 +166,7 @@
       <div class="container ai-intro-grid">
         <div class="ai-robot-stage" id="aiRobotStage">
           <div class="robot-speech-bubble" id="robotSpeechBubble" role="status" aria-live="polite">
+            <span class="speech-tag">AI ROBOT</span>
             <p id="robotSpeechText">Hey! Hello! Welcome to Kajal Gupta's portfolio — let's explore it together!</p>
           </div>
           <div class="robot-halo-ring" aria-hidden="true"></div>
@@ -329,17 +251,15 @@
           </button>
         </div>
 
-        <div class="page-block ai-briefing-card">
+        <div class="surface-card ai-briefing-card">
           <div class="ai-briefing-head">
-            <p class="lead-line">Portfolio Briefing</p>
-            <div class="owner-controls">
-              <button type="button" class="btn btn-ghost btn-sm" id="showGateBtn">
-                Name Gate
-              </button>
-              <button type="button" class="btn btn-ghost btn-sm" id="replayIntroBtn">
-                Replay Intro
-              </button>
-            </div>
+            <span class="status-pill ai-badge-inline">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>AI Assistant • Live Portfolio Briefing</span>
+            </span>
+            <button type="button" class="btn btn-ghost btn-sm" id="replayIntroBtn">
+              Replay Intro
+            </button>
           </div>
 
           <p class="ai-greeting-line" id="aiGreetingLine">
@@ -365,71 +285,12 @@
         </div>
       </div>
 
-      <div class="container intro-lab-strip">
-        <!-- Interactive Developer Computer Showcase -->
-        <article class="page-block lab-card">
-          <div class="lab-card-head">
-            <h3>CSAIML Developer Workstation</h3>
-            <div id="computerFilterMount" class="filter-dropdown-mount"></div>
-          </div>
-
-          <div class="computer-mockup computer-mockup-compact">
-            <div class="computer-bezel">
-              <div class="computer-screen">
-                <div class="screen-bar">
-                  <span class="screen-title" id="computerTabFile">aiml_pipeline.py</span>
-                </div>
-                <pre class="screen-code"><code id="computerTabCode"></code></pre>
-              </div>
-            </div>
-            <div class="computer-neck"></div>
-            <div class="computer-base"></div>
-          </div>
-        </article>
-
-        <!-- Animated AI/ML Focus Architecture Chart -->
-        <article class="page-block lab-card">
-          <div class="lab-card-head">
-            <h3>Learning &amp; Domain Architecture</h3>
-          </div>
-
-          <div class="aiml-visual-wrap">
-            <svg class="aiml-chart-svg" viewBox="0 0 400 165" fill="none" aria-label="AI and ML domain progression chart">
-              <defs>
-                <linearGradient id="introAreaGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="var(--accent-blue)" stop-opacity="0.28" />
-                  <stop offset="100%" stop-color="var(--accent-blue)" stop-opacity="0" />
-                </linearGradient>
-              </defs>
-              <line x1="24" y1="132" x2="376" y2="132" stroke="var(--border-strong)" stroke-width="1" />
-              <line x1="24" y1="92" x2="376" y2="92" stroke="var(--border-subtle)" stroke-dasharray="4 4" />
-              <line x1="24" y1="52" x2="376" y2="52" stroke="var(--border-subtle)" stroke-dasharray="4 4" />
-              <path
-                d="M24 124 C74 114, 102 90, 142 84 C182 78, 214 54, 258 46 C302 38, 340 24, 376 18 L376 132 L24 132 Z"
-                fill="url(#introAreaGrad)"
-              />
-              <path
-                class="chart-curve-path"
-                d="M24 124 C74 114, 102 90, 142 84 C182 78, 214 54, 258 46 C302 38, 340 24, 376 18"
-                stroke="var(--accent-blue)"
-                stroke-width="2.8"
-                stroke-linecap="round"
-              />
-              <!-- Vertical domain stems -->
-              <line x1="24" y1="124" x2="24" y2="132" stroke="var(--accent-blue)" stroke-width="2" />
-              <line x1="142" y1="84" x2="142" y2="132" stroke="var(--accent-indigo)" stroke-width="2" />
-              <line x1="258" y1="46" x2="258" y2="132" stroke="var(--accent-violet)" stroke-width="2" />
-              <line x1="376" y1="18" x2="376" y2="132" stroke="var(--accent-blue)" stroke-width="2" />
-            </svg>
-            <div class="chart-domain-list">
-              <span>1. C++ &amp; DSA</span>
-              <span>2. HTML / CSS / JS / React</span>
-              <span>3. Python &amp; MySQL</span>
-              <span>4. AI &amp; ML + Robotics</span>
-            </div>
-          </div>
-        </article>
-      </div>
+      <a href="#hero" class="scroll-cue" aria-label="Scroll down to view full portfolio">
+        <span>Scroll down to explore everything</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </a>
     </section>
 
     <!-- ====================================================================
@@ -438,9 +299,10 @@
     <section id="hero" class="hero-section">
       <div class="container hero-grid">
         <div class="hero-content">
-          <p class="hero-status-line" id="heroStatusPill">
-            Open to Internship Opportunities · Second Year, Third Semester
-          </p>
+          <div class="status-pill" id="heroStatusPill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internship Opportunities • Second Year, Third Semester</span>
+          </div>
 
           <h1 class="hero-heading" id="heroHeading">Hi, I'm Kajal Gupta.</h1>
           <p class="hero-subtitle" id="heroSubtitle">Software Developer &amp; AI/ML Enthusiast.</p>
@@ -511,7 +373,11 @@
               </figure>
             </div>
 
-            <div class="portrait-footer">
+            <div class="portrait-caption">
+              <div>
+                <strong id="cardName">Kajal Gupta</strong>
+                <span id="cardRole">B.Tech CSAIML • 2nd Year, 3rd Sem</span>
+              </div>
               <div class="portrait-links">
                 <a
                   href="https://github.com/kg414426900"
@@ -548,11 +414,12 @@
     <section id="about" class="section reveal-section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">About Me</h2>
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Building Foundations in Software &amp; AI</h2>
         </div>
 
         <div class="about-grid">
-          <article class="page-block about-prose-card" id="aboutProse">
+          <article class="surface-card about-prose-card" id="aboutProse">
             <!-- Populated cleanly from js/content.js -->
           </article>
 
@@ -570,16 +437,18 @@
       <div class="container">
         <div class="section-header section-header-split">
           <div>
-            <h2 class="section-title">Technical Skills</h2>
+            <span class="section-eyebrow">02 / Technical Skills</span>
+            <h2 class="section-title">Core Technologies &amp; Foundations</h2>
             <p class="section-subtitle">
-              Click any skill item to inspect how I apply it across coursework and projects.
+              Click any category or skill pill to inspect how I apply it across coursework and projects.
             </p>
           </div>
-          <div id="skillFilterBar" class="filter-dropdown-mount" aria-label="Filter skills by category"></div>
+          <div id="skillFilterBar" class="filter-group" role="group" aria-label="Filter skills by category"></div>
         </div>
 
         <div id="skillDetailBanner" class="skill-detail-banner" aria-live="polite">
-          <p id="skillDetailText">Select any skill item below to view its learning focus.</p>
+          <span class="detail-badge">Skill Focus</span>
+          <p id="skillDetailText">Select any skill card item below to preview its learning focus.</p>
         </div>
 
         <div id="skillsGrid" class="skills-grid">
@@ -595,12 +464,13 @@
       <div class="container">
         <div class="section-header section-header-split">
           <div>
-            <h2 class="section-title">Projects</h2>
+            <span class="section-eyebrow">03 / Projects</span>
+            <h2 class="section-title">Practical Projects &amp; Prototypes</h2>
             <p class="section-subtitle">
               Hardware experimentation and collaborative web concepts built during my academic journey.
             </p>
           </div>
-          <div id="projectFilterBar" class="filter-dropdown-mount" aria-label="Filter projects"></div>
+          <div id="projectFilterBar" class="filter-group" role="group" aria-label="Filter projects"></div>
         </div>
 
         <div id="projectsContainer" class="projects-stack">
@@ -615,7 +485,11 @@
     <section id="certificates" class="section reveal-section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Certificates &amp; Credentials</h2>
+          <span class="section-eyebrow">04 / Certificates &amp; Credentials</span>
+          <h2 class="section-title">Verified Learning Milestones</h2>
+          <p class="section-subtitle">
+            Click any certificate card to view the full-resolution credential in the lightbox preview.
+          </p>
         </div>
 
         <div id="certificatesGrid" class="certificates-grid">
@@ -636,7 +510,8 @@
     <section id="education" class="section reveal-section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Education</h2>
+          <span class="section-eyebrow">05 / Education</span>
+          <h2 class="section-title">Academic Background</h2>
         </div>
 
         <div id="educationTimeline" class="education-timeline">
@@ -650,7 +525,7 @@
          ==================================================================== -->
     <section id="resume" class="section reveal-section">
       <div class="container">
-        <div id="resumeCard" class="page-block resume-card">
+        <div id="resumeCard" class="surface-card resume-card">
           <!-- Rendered dynamically from js/content.js -->
         </div>
       </div>
@@ -661,7 +536,7 @@
          ==================================================================== -->
     <section id="opportunities" class="section reveal-section">
       <div class="container">
-        <div id="opportunitiesMount" class="page-block opportunities-card">
+        <div id="opportunitiesMount" class="surface-card opportunities-card">
           <!-- Rendered dynamically from js/content.js -->
         </div>
       </div>
@@ -673,18 +548,19 @@
     <section id="contact" class="section reveal-section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Contact</h2>
+          <span class="section-eyebrow">06 / Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
           <p class="section-subtitle">
             Reach out for internships, hackathons, technical collaborations, or project discussions.
           </p>
         </div>
 
         <div class="contact-grid">
-          <aside class="page-block contact-info-card" id="contactInfoCard">
+          <aside class="surface-card contact-info-card" id="contactInfoCard">
             <!-- Populated from js/content.js -->
           </aside>
 
-          <form id="contactForm" class="page-block contact-form" novalidate>
+          <form id="contactForm" class="surface-card contact-form" novalidate>
             <div class="form-row-2">
               <div class="form-field">
                 <label for="contactName">Name</label>
